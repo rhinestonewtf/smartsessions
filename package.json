@@ -1,5 +1,6 @@
 {
   "name": "smartsessions",
+  "license": "AGPL-3.0-only",
   "description": "ERC7579 SmartSession Module",
   "version": "1.0.0",
   "author": {
